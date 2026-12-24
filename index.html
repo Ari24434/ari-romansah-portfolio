@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ari Romansah | Portofolio</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans untuk kesan modern & minimalis -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        pastel: {
+                            50: '#F4F8FB',
+                            100: '#E8F1F8',
+                            200: '#CFE3F1',
+                            300: '#A9CBE4',
+                            400: '#7EAED4',
+                            500: '#5A91BE',
+                            600: '#45769F',
+                        },
+                        silver: {
+                            50: '#F8FAFC',
+                            100: '#F1F5F9',
+                            200: '#E2E8F0',
+                            300: '#CBD5E1',
+                            400: '#94A3B8',
+                            500: '#64748B',
+                            600: '#475569',
+                            800: '#1E293B',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+        .glass-nav {
+            background: rgba(248, 250, 252, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-pastel-200 selection:text-silver-800">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-silver-200/70">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#home" class="text-lg font-bold tracking-tight text-silver-800">
+                Ari<span class="text-pastel-500">.</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-silver-600">
+                <a href="#about" class="hover:text-pastel-600 transition-colors">Tentang</a>
+                <a href="#experience" class="hover:text-pastel-600 transition-colors">Pengalaman</a>
+                <a href="#projects" class="hover:text-pastel-600 transition-colors">Proyek</a>
+                <a href="#education" class="hover:text-pastel-600 transition-colors">Pendidikan</a>
+                <a href="#contact" class="px-4 py-2 rounded-full bg-pastel-100 text-pastel-600 hover:bg-pastel-200 transition-colors">Kontak</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden p-2 text-silver-600 hover:text-pastel-600 focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-silver-200 px-6 py-4 space-y-3 text-sm font-medium text-silver-600">
+            <a href="#about" class="block hover:text-pastel-600">Tentang</a>
+            <a href="#experience" class="block hover:text-pastel-600">Pengalaman</a>
+            <a href="#projects" class="block hover:text-pastel-600">Proyek</a>
+            <a href="#education" class="block hover:text-pastel-600">Pendidikan</a>
+            <a href="#contact" class="block text-pastel-600 font-semibold">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-28 px-6 max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="md:col-span-7 space-y-6 order-2 md:order-1">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pastel-100 border border-pastel-200 text-pastel-600 text-xs font-semibold tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-pastel-500"></span>
+                        A Journey of Knowledge, Care & Impact
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-silver-800 leading-tight">
+                        Halo, saya <br>
+                        <span class="text-pastel-500">Ari Romansah</span>
+                    </h1>
+                    <p class="text-base md:text-lg text-silver-500 leading-relaxed max-w-xl">
+                        Sarjana Komputer (S.Kom) Sistem Informasi yang berfokus pada <strong class="text-silver-700 font-medium">administrasi, pengelolaan data, teknologi informasi, dan analisis bisnis</strong>.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#contact" class="px-6 py-3 rounded-full bg-pastel-500 text-white text-sm font-medium hover:bg-pastel-600 transition-all shadow-sm shadow-pastel-200 flex items-center gap-2">
+                            Hubungi Saya
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#experience" class="px-6 py-3 rounded-full bg-white border border-silver-200 text-silver-700 text-sm font-medium hover:border-pastel-300 hover:bg-pastel-50 transition-all">
+                            Lihat Pengalaman
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image / Profile Placeholder -->
+                <div class="md:col-span-5 flex justify-center order-1 md:order-2">
+                    <div class="relative">
+                        <!-- Soft pastel decorative blur behind image -->
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-pastel-200/70 via-silver-200/50 to-pastel-100/70 rounded-full blur-2xl -z-10"></div>
+                        <div class="w-64 h-64 md:w-80 md:h-80 rounded-3xl overflow-hidden border-4 border-white shadow-xl shadow-silver-200/60 bg-pastel-50 flex items-center justify-center">
+                            <!-- Ganti src dengan foto profil asli Anda -->
+                            <img src="https://ui-avatars.com/api/?name=Ari+Romansah&background=E8F1F8&color=45769F&size=512&font-size=0.33" 
+                                 alt="Foto Profil Ari Romansah" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-4 -left-4 md:-left-8 bg-white border border-silver-200 px-4 py-3 rounded-2xl shadow-lg shadow-silver-200/50 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-pastel-100 flex items-center justify-center text-pastel-600">
+                                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-silver-400 font-medium">Lulusan S1</p>
+                                <p class="text-sm font-bold text-silver-800">Sistem Informasi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white border-y border-silver-200/60">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="max-w-3xl">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-pastel-500 mb-3">Tentang Saya</h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-silver-800 mb-6">Analitis, Teliti, dan Berorientasi pada Solusi</h3>
+                    <p class="text-silver-600 leading-relaxed mb-8">
+                        Saya merupakan lulusan S1 Sistem Informasi dengan gelar Sarjana Komputer (S.Kom) yang memiliki ketertarikan pada bidang administrasi, pengelolaan data, teknologi informasi, dan bisnis. Memiliki kemampuan berpikir analitis, teliti, terorganisir, serta mampu bekerja secara individu maupun dalam tim. Saya memiliki kemauan belajar yang tinggi, adaptif terhadap lingkungan baru, dan berkomitmen untuk terus mengembangkan kemampuan serta memberikan kontribusi positif bagi perusahaan.
+                    </p>
+                </div>
+
+                <!-- Interest / Core Focus Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8">
+                    <div class="p-6 rounded-2xl bg-silver-50 border border-silver-200/80 hover:border-pastel-300 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-4">
+                            <i data-lucide="database" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-semibold text-silver-800 mb-1">Pengelolaan Data</h4>
+                        <p class="text-sm text-silver-500">Penginputan, pengolahan, pemeriksaan, dan penyajian data yang akurat.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-silver-50 border border-silver-200/80 hover:border-pastel-300 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-4">
+                            <i data-lucide="file-text" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-semibold text-silver-800 mb-1">Administrasi</h4>
+                        <p class="text-sm text-silver-500">Perencanaan program, penganggaran (SIPD RI), dan pengarsipan terstruktur.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-silver-50 border border-silver-200/80 hover:border-pastel-300 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-4">
+                            <i data-lucide="laptop" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-semibold text-silver-800 mb-1">Teknologi Informasi</h4>
+                        <p class="text-sm text-silver-500">Analisis, perancangan sistem informasi, dan manajemen proyek TI.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-silver-50 border border-silver-200/80 hover:border-pastel-300 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-4">
+                            <i data-lucide="trending-up" class="w-5 h-5"></i>
+                        </div>
+                        <h4 class="font-semibold text-silver-800 mb-1">Analisis Bisnis</h4>
+                        <p class="text-sm text-silver-500">Mendukung efektivitas proses bisnis dan pengambilan keputusan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-20 px-6 max-w-6xl mx-auto">
+            <div class="mb-12">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-pastel-500 mb-3">Pengalaman</h2>
+                <h3 class="text-2xl md:text-3xl font-bold text-silver-800">Pengalaman Magang & Organisasi</h3>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Experience 1 -->
+                <div class="p-6 md:p-8 rounded-2xl bg-white border border-silver-200 hover:border-pastel-300 transition-all shadow-sm shadow-silver-100">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-lg font-bold text-silver-800">Tim Kerja Perencanaan Program Kesehatan</h4>
+                            <p class="text-pastel-600 font-medium text-sm">Dinas Kesehatan Provinsi Lampung — Bandar Lampung</p>
+                        </div>
+                        <span class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-pastel-50 text-pastel-600 text-xs font-semibold border border-pastel-200">
+                            Jul 2025 – Sep 2025
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-silver-600 list-disc list-inside marker:text-pastel-400">
+                        <li>Melakukan penginputan, pengolahan, dan pemeriksaan data untuk mendukung kebutuhan administrasi perencanaan program kesehatan.</li>
+                        <li>Membantu penyusunan dokumen perencanaan dan penganggaran melalui aplikasi SIPD RI.</li>
+                        <li>Membantu pengolahan informasi dan penyusunan laporan administrasi untuk mendukung proses pengambilan keputusan.</li>
+                        <li>Berkoordinasi dengan staf terkait dalam memastikan kelancaran pengelolaan data dan administrasi perencanaan program.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="p-6 md:p-8 rounded-2xl bg-white border border-silver-200 hover:border-pastel-300 transition-all shadow-sm shadow-silver-100">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-lg font-bold text-silver-800">Bagian Umum Perusahaan</h4>
+                            <p class="text-pastel-600 font-medium text-sm">Perusahaan Daerah Air Minum (PDAM) Way Rilau — Bandar Lampung</p>
+                        </div>
+                        <span class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-silver-100 text-silver-600 text-xs font-semibold border border-silver-200">
+                            Mar 2021 – May 2021
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-silver-600 list-disc list-inside marker:text-pastel-400">
+                        <li>Melaksanakan kegiatan administrasi perkantoran serta pengelolaan dokumen dan surat-menyurat perusahaan.</li>
+                        <li>Melakukan pencatatan, pengelompokan, pemeriksaan, dan pengarsipan dokumen agar informasi tersimpan terstruktur.</li>
+                        <li>Membantu pengelolaan data administrasi serta dokumentasi surat masuk dan surat keluar.</li>
+                        <li>Mendukung kegiatan operasional Bagian Umum serta membantu koordinasi kebutuhan administrasi antarbagian.</li>
+                    </ul>
+                </div>
+
+                <!-- Organization -->
+                <div class="p-6 md:p-8 rounded-2xl bg-silver-50/70 border border-silver-200">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-lg font-bold text-silver-800">Anggota — UKM Futsal</h4>
+                            <p class="text-silver-500 font-medium text-sm">Unit Kegiatan Mahasiswa — Bandar Lampung</p>
+                        </div>
+                        <span class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-white text-silver-600 text-xs font-semibold border border-silver-200">
+                            Aug 2022 – Aug 2023
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-silver-600 list-disc list-inside marker:text-silver-400">
+                        <li>Mengikuti kegiatan pertandingan, kompetisi, serta turnamen futsal antaruniversitas.</li>
+                        <li>Menjaga kedisiplinan, tanggung jawab, dan komitmen dalam setiap kegiatan organisasi.</li>
+                        <li>Mengembangkan kemampuan komunikasi, kerja sama tim, kepemimpinan, dan pemecahan masalah.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-white border-y border-silver-200/60">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="mb-12">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-pastel-500 mb-3">Proyek</h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-silver-800">Pencapaian & Proyek Terbaru</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="group p-6 md:p-8 rounded-2xl bg-pastel-50/50 border border-pastel-200/80 hover:border-pastel-400 transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-2xl bg-white border border-pastel-200 flex items-center justify-center text-pastel-600 shadow-sm">
+                                <i data-lucide="globe" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white text-pastel-600 border border-pastel-200">2026</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-silver-800 mb-2 group-hover:text-pastel-600 transition-colors">
+                            Website Tryout CPNS — Oman's Club Academy
+                        </h4>
+                        <p class="text-sm text-silver-600 leading-relaxed mb-4">
+                            Mengembangkan dan mengelola sistem website Tryout CPNS yang berfokus pada pengelolaan serta penyusunan data soal, data peserta, hasil tryout, dan informasi administrasi sistem secara terstruktur.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-white border border-silver-200 text-silver-600">Sistem Informasi</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-white border border-silver-200 text-silver-600">Pengelolaan Data</span>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-white border border-silver-200 text-silver-600">Administrasi Web</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 px-6 max-w-6xl mx-auto">
+            <div class="mb-12">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-pastel-500 mb-3">Pendidikan</h2>
+                <h3 class="text-2xl md:text-3xl font-bold text-silver-800">Latar Belakang Akademik</h3>
+            </div>
+
+            <div class="p-6 md:p-8 rounded-2xl bg-white border border-silver-200 shadow-sm shadow-silver-100">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                    <div>
+                        <h4 class="text-xl font-bold text-silver-800">Universitas Islam Negeri Raden Intan Lampung</h4>
+                        <p class="text-pastel-600 font-medium text-sm">S1 Sistem Informasi (S.Kom) — IPK: 3.45 / 4.00</p>
+                    </div>
+                    <span class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-pastel-50 text-pastel-600 text-xs font-semibold border border-pastel-200">
+                        Sep 2022 – Jul 2026
+                    </span>
+                </div>
+                <p class="text-xs text-silver-400 mb-4">Jl. Endro Suratmin, Sukarame, Kec. Sukarame, Kota Bandar Lampung, Lampung 35131</p>
+                <ul class="space-y-2 text-sm text-silver-600 list-disc list-inside marker:text-pastel-400">
+                    <li>Mempelajari analisis dan perancangan sistem informasi untuk mengidentifikasi kebutuhan serta meningkatkan efektivitas proses bisnis.</li>
+                    <li>Melakukan pengolahan, analisis, dan penyajian data untuk menghasilkan informasi yang mendukung pengambilan keputusan.</li>
+                    <li>Mempelajari manajemen proyek teknologi informasi, proses bisnis, serta penerapan sistem informasi dalam organisasi.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-pastel-50 border-t border-pastel-200/60">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="max-w-2xl mx-auto text-center mb-12">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-pastel-500 mb-3">Kontak</h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-silver-800 mb-4">Mari Terhubung</h3>
+                    <p class="text-silver-600 text-sm md:text-base">
+                        Terbuka untuk peluang kerja, kolaborasi proyek, atau diskusi seputar administrasi, pengelolaan data, dan sistem informasi.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                    <a href="mailto:arisimdik@gmail.com" class="p-6 rounded-2xl bg-white border border-silver-200 hover:border-pastel-400 transition-all text-center group">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-xs text-silver-400 font-medium mb-1">Email</p>
+                        <p class="text-sm font-semibold text-silver-800">arisimdik@gmail.com</p>
+                    </a>
+
+                    <a href="https://wa.me/6283809896184" target="_blank" rel="noopener" class="p-6 rounded-2xl bg-white border border-silver-200 hover:border-pastel-400 transition-all text-center group">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-xs text-silver-400 font-medium mb-1">Telepon / WhatsApp</p>
+                        <p class="text-sm font-semibold text-silver-800">083809896184</p>
+                    </a>
+
+                    <div class="p-6 rounded-2xl bg-white border border-silver-200 text-center">
+                        <div class="w-12 h-12 mx-auto rounded-xl bg-pastel-100 text-pastel-600 flex items-center justify-center mb-3">
+                            <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-xs text-silver-400 font-medium mb-1">Lokasi</p>
+                        <p class="text-sm font-semibold text-silver-800">Kec. Panjang, Bandar Lampung</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-white border-t border-silver-200 text-center px-6">
+        <p class="text-xs text-silver-400">
+            © 2026 Ari Romansah. Dibangun dengan HTML & Tailwind CSS.
+        </p>
+    </footer>
+
+    <!-- Script untuk Icon & Mobile Menu -->
+    <script>
+        lucide.createIcons();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup menu mobile saat link diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
